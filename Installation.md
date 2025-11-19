@@ -1,5 +1,7 @@
 # Installation
 
+After you've installed EmuSync on your device, you'll need to [[set up a storage provider | Setting up a storage provider]] next.
+
 ## Installation on Windows
 
 1. Download the [Windows Installer](https://github.com/emu-sync/EmuSync/releases/latest/download/EmuSync-Win-x64.exe).
