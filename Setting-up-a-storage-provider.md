@@ -1,7 +1,6 @@
-# Setting up a storage provider
-
 Before you can do anything in EmuSync, you need to connect to a storage provder. This is where EmuSync will store your game saves, as well as using it as a pseudo database. Once you have set up a storage provider, you can set up your first [[game sync | Setting up a game sync]].
 
+## Setting up a provider
 
 1. Go to `This device`.
 1. In the `Storage provider` section, select one of the available storage providers.
