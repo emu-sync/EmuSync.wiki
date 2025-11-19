@@ -1,5 +1,3 @@
-# Welcome to EmuSync
-
 EmuSync is a lightweight tool that keeps your game saves consistent across different devices and operating systems.
 
 ## Why EmuSync exists
@@ -19,7 +17,7 @@ EmuSync acts as a thin layer between your local save folders and your cloud stor
 1. You link a supported storage provider.  
 1. EmuSync creates data in that provider to track your defined games.
 1. For each game, tell EmuSync where the save directory is for each of your connected devices.
-1. Let EmuSync automatically handle the syncing of your game saves OR manually control when you sync the saves.
+1. Let EmuSync automatically handle the syncing of your game saves OR manually choose when you sync the saves.
 
 This approach keeps EmuSync:
 - **Free** — no server hosting costs on our end.
