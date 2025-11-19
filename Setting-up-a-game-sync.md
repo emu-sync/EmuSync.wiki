@@ -1,5 +1,3 @@
-# Setting up a game sync
-
 Now you've linked your storage provider, you can set up your first game sync.
 
 1. Go to `Games`.
