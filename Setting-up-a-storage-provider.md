@@ -5,7 +5,7 @@ Before you can do anything in EmuSync, you need to connect to a storage provder.
 1. Go to `This device`.
 1. In the `Storage provider` section, select one of the available storage providers.
 
-## Google Drive
+### Google Drive
 1. A window should pop up, prompting you to log in or select an account.  
    <img width="400" height="413" alt="image" src="https://github.com/user-attachments/assets/435cb4bf-569f-4bbe-8bac-aa0eda452a9f" />
 1. Log in or select the account you wish to use.
@@ -18,7 +18,7 @@ Before you can do anything in EmuSync, you need to connect to a storage provder.
    <img width="400" height="332" alt="image" src="https://github.com/user-attachments/assets/ba97b4c2-8c2e-493a-acfd-43750efed091" />
 
 
-## Dropbox
+### Dropbox
 1. A window should pop up, prompting you to log in .
 1. After logging in, you may see a screen like this:  
    <img width="400" height="360" alt="image" src="https://github.com/user-attachments/assets/e8891d98-b9ce-4288-a981-24834e24efb7" />
