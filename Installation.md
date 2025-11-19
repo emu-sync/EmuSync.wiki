@@ -1,5 +1,3 @@
-# Installation
-
 After you've installed EmuSync on your device, you'll need to [[set up a storage provider | Setting up a storage provider]] next.
 
 ## Installation on Windows
