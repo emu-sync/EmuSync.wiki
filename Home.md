@@ -1,6 +1,6 @@
 EmuSync is a lightweight tool that keeps your game saves consistent across different devices and operating systems.
 
-If you're new to EmuSync, follow the Getting started process, starting with * [[Installation | Installation]].
+If you're new to EmuSync, follow the Getting started process, starting with [[Installation | Installation]].
 
 ## Why EmuSync exists
 
