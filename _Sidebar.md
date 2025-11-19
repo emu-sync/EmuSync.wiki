@@ -14,5 +14,6 @@
 * [[About | About section]]
 
 ### Misc
+* [[Preview EmuSync | Preview EmuSync]]
 * [[Uninstalling | Uninstalling]]
 * [[FAQs | FAQs]]
