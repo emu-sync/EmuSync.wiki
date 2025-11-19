@@ -1,6 +1,3 @@
-This page will explain how to use the `All devices` section in EmuSync.
-
-## All devices
 This section will show all devices connected to your storage provider. If you want to remove a device, I'd recommend doing this via the `This device` section on the device itself by unlinking the storage provider.
 
 However, if you no longer have access to a device and want it to stop appearing in EmuSync, you can remove them in this section.
