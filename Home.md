@@ -1,5 +1,7 @@
 EmuSync is a lightweight tool that keeps your game saves consistent across different devices and operating systems.
 
+If you're new to EmuSync, follow the Getting started process, starting with * [[Installation | Installation]].
+
 ## Why EmuSync exists
 
 Most game stores/providers have their own cloud sync, which is great if you purchase your games through that provider. Emulators, and games acquired through other means, aren't included in these syncs.
