@@ -12,3 +12,7 @@
 * [[This device | This device section]]
 * [[All devices | All devices section]]
 * [[About | About section]]
+
+### Misc
+* [[Uninstalling | Uninstalling]]
+* [[FAQs | FAQs]]
