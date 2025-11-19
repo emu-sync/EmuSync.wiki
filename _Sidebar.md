@@ -1,3 +1,3 @@
-### Storage providers
+### Getting started
 
-* [[Text | Home]]
+* [[Installation | Installation]]
