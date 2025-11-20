@@ -21,7 +21,7 @@ You may need to close and reopen EmuSync after you restart the agent.
 1. I recommend running the installer script again, choosing update, which will remove the service and reinstall it.
 
 
-### Which games/emulators work with EmuSync?
+## Which games/emulators work with EmuSync?
 Any! In fact, EmuSync doesn't even know or care about which games or emulators you use, it just syncs the contents of a folder.
 
 ## How do I know where my game saves are stored?
