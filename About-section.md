@@ -1,0 +1,1 @@
+This section will show you which version of EmuSync you're running, and if there is a new version of EmuSync available.
