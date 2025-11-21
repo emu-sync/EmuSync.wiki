@@ -3,10 +3,14 @@ This page is where you will link to your storage provider, change details about 
 ## Device details
 Here you can set a name for your device - it doesn't matter what is it, it just needs to be something that makes sense to you!
 
-You can also change how often AutoSync will check for new updates, as well as see when the next AutoSync check will occur.
+You can change how often AutoSync will check for new updates, as well as see when the next AutoSync check will occur.
 
 The operating system of the device will also be displayed here.
 
+## Game save detection
+EmuSync will scan your system for known game save locations about once every 6 hours. If you want to manually trigger a new scan, use the `Scan now` button.
+
+The results of this scan can found be when you add or edit a game - they will appear in the `Game suggestions` input.
 
 ## EmuSync agent status
 The EmuSync agent is the service that runs in the background, performing auto sync tasks and acting as a backend for the application. 
