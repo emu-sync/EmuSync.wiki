@@ -3,6 +3,8 @@ This page is where you will link to your storage provider, change details about 
 ## Device details
 Here you can set a name for your device - it doesn't matter what is it, it just needs to be something that makes sense to you!
 
+You can also change how often AutoSync will check for new updates, as well as see when the next AutoSync check will occur.
+
 The operating system of the device will also be displayed here.
 
 
