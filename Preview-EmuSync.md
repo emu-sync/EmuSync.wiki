@@ -5,7 +5,9 @@
 
 
 ## This device
-<img width="800" height="430" alt="image" src="https://github.com/user-attachments/assets/1d07bbc1-6b30-4eb9-8a3c-78895456c906" />
+<img width="800" height="430" alt="image"  src="https://github.com/user-attachments/assets/fff3ec5f-ff48-4021-8b6e-7d28e3755221" />
+
+
 
 ## All devices
 <img width="800" height="430" alt="image" src="https://github.com/user-attachments/assets/4a20e61b-8744-4c51-a50b-4bb3bac66484" />
