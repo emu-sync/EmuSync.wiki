@@ -2,10 +2,13 @@ Now you've linked your storage provider, you can set up your first game sync.
 
 1. Go to `Games`.
 1. In the top left, use the `Add new game` button.
-1. Enter a name for the game.
+1. Enter a name for the game OR search for a game in the suggestions.
 1. If you want EmuSync to keep the game synced in the background, check the `Automatically sync this game?` checkbox. I recommend **NOT** enabling this until you're comfortable with how EmuSync works.
-1. Enter the sync locations for each device you have connected to EmuSync.
+1. Enter the sync locations for each device you have connected to EmuSync OR if you selected a suggested game, the current device will be populated for you.
 1. Use the `Save changes` button.
+
+PLEASE NOTE: If using the suggested games, only the current device will have the sync location populated. The name of the game is also set.
+In some cases, you may have multiple locations available to pick from for a game. In cases like this, you should manually check which is the correct location.
 
 ## Why is auto sync not recommended?
 The auto sync feature is great in most cases, but there is a risk to using it which could lead to your game sames being overwritten with older saves. 
