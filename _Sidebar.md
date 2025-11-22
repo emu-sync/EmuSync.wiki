@@ -16,4 +16,5 @@
 ### Misc
 * [[Preview EmuSync | Preview EmuSync]]
 * [[Uninstalling | Uninstalling]]
+* [[Game save detection | Game save detection]]
 * [[FAQs | FAQs]]
