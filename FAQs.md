@@ -49,7 +49,7 @@ You game may not be in the list for a few reasons:
 - PCGamingWiki has incorrect or missing data.
    - This is where the ludusavi-manifest pulls its data from.
 - The ludusavi-manifest hasn't been updated with the latest data from PCGamingWiki.
-- You have an illegitimate copy of a game, which is using a different save location from the legitimate version.
+- You have an illegitimate copy of a game, which is using a different save location from the legitimate version. I have tried my best to account for these, but it's probably not perfect.
 - You're expecting to see emulated game saves - these aren't supported right now, sorry.
 
 ## I found a bug - where can I raise it?
