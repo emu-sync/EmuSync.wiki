@@ -3,6 +3,7 @@ EmuSync uses your cloud storage provider as a pseudo document storage database -
 
 Cloud storage providers are not designed to work in this way, so unfortunately EmuSync is at the mercy of the latency from your cloud storage provider.
 
+EmuSync also features a locking mechanism when it reads/updates metadata in your cloud provider. This is done to ensure that concurrent updates from a singular device don't overwrite each other.
 
 ## What does "The EmuSync agent is not running." mean?
 The EmuSync agent is a separate process that needs to run on your device. It handles automatic syncing in the background, even when you don't have EmuSync open, but is also the back-end to this application. If it's not running, you'll need to start it.
