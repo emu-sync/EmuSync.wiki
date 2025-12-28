@@ -18,4 +18,5 @@
 * [[Preview EmuSync | Preview EmuSync]]
 * [[Uninstalling | Uninstalling]]
 * [[Game save detection | Game save detection]]
+* [[Local game backups | Local game backups]]
 * [[FAQs | FAQs]]
