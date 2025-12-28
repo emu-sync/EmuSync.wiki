@@ -11,6 +11,7 @@
 * [[Games | Game section]]
 * [[This device | This device section]]
 * [[All devices | All devices section]]
+* [[Local sync history | Local sync history]]
 * [[About | About section]]
 
 ### Misc
