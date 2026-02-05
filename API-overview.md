@@ -2,6 +2,10 @@ This page provides general information about the EmuSync local agent API, includ
 
 The API is intended for advanced users who want to interact with EmuSync programmatically (for example, via scripts or third-party tools).
 
+Documentation for endpoints can be found here:
+- [[Game | Game API]]
+- [[GameSync | GameSync API]]
+
 ## Agent Overview
 
 The EmuSync agent runs locally on your device as a background service.
