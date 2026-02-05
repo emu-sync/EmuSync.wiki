@@ -14,6 +14,11 @@
 * [[Local sync history | Local sync history]]
 * [[About | About section]]
 
+### API
+* [[Overview | API overview]]
+* [[Game | Game API]]
+* [[GameSync | GameSync API]]
+
 ### Misc
 * [[Preview EmuSync | Preview EmuSync]]
 * [[Uninstalling | Uninstalling]]
