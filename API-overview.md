@@ -6,6 +6,8 @@ Documentation for endpoints can be found here:
 - [[Game | Game API]]
 - [[GameSync | GameSync API]]
 
+Thanks to [SidoIndeedo](https://github.com/SidoIndeedo) for creating the API documentation!
+
 ## Agent Overview
 
 The EmuSync agent runs locally on your device as a background service.
