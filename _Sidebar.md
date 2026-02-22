@@ -9,6 +9,7 @@
 
 * [[Home | Home page section]]
 * [[Games | Game section]]
+* [[Quick add games | Quick add games section]]
 * [[This device | This device section]]
 * [[All devices | All devices section]]
 * [[Local sync history | Local sync history]]
