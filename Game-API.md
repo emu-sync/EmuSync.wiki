@@ -46,6 +46,10 @@ GET http://localhost:5353/Game
         "autoSync": true,
         "lastSyncedFrom": "Device 2 ID",
         "lastSyncTimeUtc": "2024-01-01T12:00:00Z",
+        "maximumLocalGameBackups": 7,
+        "syncSourceIdLocations": {
+            "abcdef": "C:\\Your\\Location"
+        },
         "syncStatusId": 2,
         "storageBytes": 12345678
     },
@@ -54,6 +58,10 @@ GET http://localhost:5353/Game
         "id": "xyz987654321",
         "name": "Another Game",
         "autoSync": false,
+        "maximumLocalGameBackups": null,
+        "syncSourceIdLocations": {
+            "abcdef": "C:\\Your\\Location"
+        },
         "lastSyncedFrom": null,
         "lastSyncTimeUtc": null,
         "syncStatusId": 1,
@@ -98,6 +106,7 @@ GET http://localhost:5353/Game/abcdef123456
     "id": "abcdef123456",
     "name": "Example Game",
     "autoSync": true,
+    "maximumLocalGameBackups": null,
     "syncSourceIdLocations": {
         "abcdef": "C:\\Your\\Location"
     },
