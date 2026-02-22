@@ -19,7 +19,7 @@ Before you can do anything in EmuSync, you need to connect to a storage provder.
 
 
 ### Dropbox
-1. A window should pop up, prompting you to log in .
+1. A window should pop up, prompting you to log in.
 1. After logging in, you may see a screen like this:  
    <img width="400" height="360" alt="image" src="https://github.com/user-attachments/assets/e8891d98-b9ce-4288-a981-24834e24efb7" />
 1. Click the `Continue` button.
@@ -31,3 +31,10 @@ Before you can do anything in EmuSync, you need to connect to a storage provder.
 1. If the link was successful, you should see a message: `Auth successful - please close this window`.
 1. Close the window - you should now see your linked storage provider.  
    <img width="400" height="323" alt="image" src="https://github.com/user-attachments/assets/33921871-25d9-42cc-9f3a-99a9042687b0" />
+
+### Shared/local folder
+1. A popup should appear where you can enter the desired folder path.
+   - If you are on Windows using a shared folder, you need to specify the full path rather than the letter it might be mapped to. For example, if you have a shared folder mapped to `X:` on your device, instead of `X:\MySharedFolder` it should be `\\YourDevice\MySharedFolder`.
+   - If you are on Windows, you can enter the username and password required to access the folder (if required).
+   - If you are on Linux, you will need to ensure the folder is mounted and accessible to your user outside of EmuSync.
+2. Click the `Save` button to save the details. If this fails, double check you have entered the correct username/password and the correct path.
